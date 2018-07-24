@@ -19,7 +19,7 @@ Con respecto a los puntos adicionales las soluciones propuestas fueron las sigui
 
 Lo que se hizo para esta parte fue definir un nuevo método llamado **esperar()** dentro de la clase Dispatcher que se ejecuta cada vez que no hay agentes disponibles para atender la llamada. 
 
-Este método encola las llamadas y un thread independiente en la misma clase se encuentra verificando ese encolamiento y la disponibilidad de los agentes para atender las llamadas , de esta manera si por algún motivo no hay agentes para atender las llamadas en un momento dado siempre se mantendrán a la espera hasta que un agente las retome.
+Este método encola las llamadas y un thread independiente en la misma clase se encuentra verificando ese encolamiento y la disponibilidad de los agentes para atender las llamadas , de esta manera si por algún motivo no hay agentes para atender las llamadas en un momento dado , siempre se mantendrán a la espera hasta que un agente las retome.
 
 2. _Dar alguna solución sobre qué pasa con una llamada cuando entran más de 10 llamadas concurrentes._
 
